@@ -49,3 +49,4 @@ result-*
 .notion-oauth-tokens.json
 .notion-oauth-tokens.json.tmp-*
 .notion-oauth-tokens.json.lock/
+.codex/
