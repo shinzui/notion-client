@@ -1,5 +1,11 @@
 # Changelog for `notion-client-effectful`
 
+## Unreleased
+
+### Dependencies
+
+* Allow `aeson` 2.3 ([#1](https://github.com/shinzui/notion-client/issues/1)).
+
 ## 0.4.0.0 - 2026-10-19
 
 ### Breaking Changes

@@ -62,7 +62,7 @@ library
     TypeOperators
 
   build-depends:
-    aeson >=2.2 && <2.3,
+    aeson >=2.2 && <2.4,
     base >=4.18 && <5,
     effectful-core >=2.5 && <3,
     notion-client >=0.10 && <0.11,

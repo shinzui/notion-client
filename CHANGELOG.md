@@ -1,5 +1,12 @@
 # Changelog for notion-client
 
+## Unreleased
+
+### Dependencies
+
+* Allow `aeson` 2.3, `containers` 0.8, `http-api-data` 0.7, `http-client-tls` 0.4, `servant-multipart-api` and `servant-multipart-client` 0.13, and `time` 1.15 ([#1](https://github.com/shinzui/notion-client/issues/1)).
+* Depend on `ram`, the maintained fork of `memory`, for `Data.ByteArray.constEq`.
+
 ## 0.10.0.0 (2026-10-19)
 
 ### Breaking Changes
