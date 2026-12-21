@@ -1,6 +1,6 @@
 # Changelog for `notion-client-effectful`
 
-## Unreleased
+## 0.4.0.1 - 2026-12-20
 
 ### Dependencies
 

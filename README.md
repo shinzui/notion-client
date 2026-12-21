@@ -513,8 +513,8 @@ a public connection's client ID and secret instead.
 
 ## Release preparation
 
-The release pair is `notion-client-0.10.0.0` and
-`notion-client-effectful-0.4.0.0`, targeting Notion API `2026-03-11` and validated
+The release pair is `notion-client-0.10.0.1` and
+`notion-client-effectful-0.4.0.1`, targeting Notion API `2026-03-11` and validated
 with GHC 9.12.4. Keep both Cabal versions, the companion's core bound and both
 changelogs aligned. Run from the repository root:
 

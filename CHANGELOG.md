@@ -1,6 +1,6 @@
 # Changelog for notion-client
 
-## Unreleased
+## 0.10.0.1 (2026-12-20)
 
 ### Dependencies
 

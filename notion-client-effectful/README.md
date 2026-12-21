@@ -147,8 +147,8 @@ Use compatible versions of both packages:
 | 0.3.x | `>=0.9 && <0.10` |
 | 0.2.x | `>=0.8 && <0.9` |
 
-The prepared release is `notion-client-effectful-0.4.0.0` with
-`notion-client-0.10.0.0`. The companion's core bound moves with each breaking core
+The prepared release is `notion-client-effectful-0.4.0.1` with
+`notion-client-0.10.0.1`. The companion's core bound moves with each breaking core
 release, even when `Methods` fields are unchanged. See the
 [changelog](CHANGELOG.md) for migration details and the repository's
 [release preparation](https://github.com/shinzui/notion-client#release-preparation)
